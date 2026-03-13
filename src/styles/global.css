@@ -1,0 +1,77 @@
+.sombreado {
+  display: inline-block;
+  padding: 0px 5px;
+  border-radius: 5px;
+  margin: 5px 0px;
+}
+
+.quicksand {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.fondo {
+  background-color: #111827;
+  /* Surface */
+  padding: 20px;
+  border-radius: 1rem;
+  /* rounded-2xl */
+}
+
+.fondo2 {
+  background-color: #111827;
+  /* Surface */
+  padding: 2.5rem;
+  /* p-10 */
+  color: #E5E7EB;
+  border-radius: 1rem;
+}
+
+.fondologin {
+  background-color: #0B0F14;
+  /* Bg Principal */
+  background-image: radial-gradient(circle at center, #1F2933 0%, #0B0F14 100%);
+}
+
+.borde-superior::before {
+  content: "";
+  display: block;
+  width: 80%;
+  height: 2px;
+  background-color: black;
+  margin: 0 auto 1.5rem auto;
+}
+
+@keyframes fadeInModal {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes fadeOutModal {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+}
+
+.modal-anim-in {
+  animation: fadeInModal 0.25s ease-out forwards;
+}
+
+.modal-anim-out {
+  animation: fadeOutModal 0.25s ease-in forwards;
+}
