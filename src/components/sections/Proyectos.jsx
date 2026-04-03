@@ -11,7 +11,7 @@ export default function Proyectos() {
                             <h3 className="card-title text-white">Proyecto Nutrición</h3>
                             <p className="text-gray-400">Aplicación completa de gestión nutricional.</p>
                             <div className="card-actions justify-end mt-4">
-                                <a href="http://localhost:5173" className="btn btn-primary btn-sm">Ver App</a>
+                                <a href="http://nutricalculos.vercel.app" className="btn btn-primary btn-sm" target="_blank">Ver App</a>
                             </div>
                         </div>
                     </div>

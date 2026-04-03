@@ -32,14 +32,8 @@ export default function Header() {
 
     return (
         <div className="navbar bg-black text-white px-6 fixed top-0 w-full z-50 shadow-md">
-            <div className="flex w-full items-center justify-between">
+            <div className="flex w-full items-center justify-center">
 
-                {/* Logo / Brand */}
-                <div className="flex-1 justify-start">
-                    <button onClick={() => handleNavigation('inicio')} className="text-xl font-bold tracking-tighter hover:text-gray-300 transition">
-                        SANTY
-                    </button>
-                </div>
 
                 {/* Mobile Menu Toggle */}
                 <div className="lg:hidden ml-auto z-50">
@@ -83,17 +77,15 @@ export default function Header() {
                 </div>
 
                 {/* Desktop Nav */}
-                <div className="hidden lg:flex flex-1 justify-center">
-                    <ul className="menu menu-horizontal px-1 gap-6">
-                        <li><button onClick={() => handleNavigation('inicio')} className="hover:text-gray-300 font-medium">Inicio</button></li>
-                        <li><button onClick={() => handleNavigation('proyectos')} className="hover:text-gray-300 font-medium">Proyectos</button></li>
-                        <li><button onClick={() => handleNavigation('/contact')} className="hover:text-gray-300 font-medium">Contacto</button></li>
+                <div className="hidden lg:flex justify-center">
+                    <ul className="flex items-center gap-8 list-none m-0 p-0">
+                        <li><button onClick={() => handleNavigation('inicio')} className="hover:text-gray-300 font-medium border-none outline-none bg-transparent">Inicio</button></li>
+                        <li><button onClick={() => handleNavigation('sobre-mi')} className="hover:text-gray-300 font-medium border-none outline-none bg-transparent">Sobre mi</button></li>
+                        <li><button onClick={() => handleNavigation('proyectos')} className="hover:text-gray-300 font-medium border-none outline-none bg-transparent">Proyectos</button></li>
+                        <li><button onClick={() => handleNavigation('/contact')} className="hover:text-gray-300 font-medium border-none outline-none bg-transparent">Contacto</button></li>
                     </ul>
                 </div>
 
-                <div className="hidden lg:flex flex-1 justify-end">
-                    {/* Placeholder for future links like Github/LinkedIn icons */}
-                </div>
 
             </div>
         </div>

@@ -8,7 +8,7 @@ export default function Home() {
             <section id="inicio">
                 <Presentacion />
             </section>
-            <section id="aboutme">
+            <section id="sobre-mi">
                 <AboutMe />
             </section>
             <section id="proyectos">
